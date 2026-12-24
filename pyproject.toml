@@ -26,7 +26,7 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-    "mcp>=2.3,<2.4",
+    "mcp>=2.3,<2.5",
     "platformdirs>=4.12.2",
     "pydantic>=2.10",
     "pyyaml>=6.0",
